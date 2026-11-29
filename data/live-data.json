@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T19:19:18.669011+00:00",
+  "updatedAt": "2026-11-29T00:56:35.275612+00:00",
   "classic": [
     {
       "rank": 1,
@@ -266,7 +266,7 @@
     {
       "month": "November",
       "manager": "Kasper Fossen",
-      "points": 125,
+      "points": 149,
       "inProgress": true
     }
   ],
@@ -1556,21 +1556,21 @@
       "finished": false,
       "entries": {
         "6097974": {
-          "roundPoints": 0,
+          "roundPoints": 32,
           "captain": "B.Fernandes",
           "chipUsed": "freehit",
           "topScorer": "Muharemović",
           "topScorerPoints": 8
         },
         "893431": {
-          "roundPoints": 0,
+          "roundPoints": 9,
           "captain": "De Cuyper",
           "chipUsed": null,
           "topScorer": "Muharemović",
           "topScorerPoints": 8
         },
         "2817046": {
-          "roundPoints": 2,
+          "roundPoints": 4,
           "captain": "Evanilson",
           "chipUsed": null,
           "topScorer": "Palmer",
@@ -1584,28 +1584,28 @@
           "topScorerPoints": 2
         },
         "2212762": {
-          "roundPoints": -2,
+          "roundPoints": 20,
           "captain": "Calvert-Lewin",
           "chipUsed": null,
           "topScorer": "Muharemović",
           "topScorerPoints": 8
         },
         "3326579": {
-          "roundPoints": 2,
+          "roundPoints": 16,
           "captain": "Haaland",
           "chipUsed": null,
           "topScorer": "Calvert-Lewin",
           "topScorerPoints": 7
         },
         "3513207": {
-          "roundPoints": 2,
+          "roundPoints": 19,
           "captain": "Calvert-Lewin",
           "chipUsed": null,
           "topScorer": "Calvert-Lewin",
           "topScorerPoints": 7
         },
         "7147920": {
-          "roundPoints": 4,
+          "roundPoints": 28,
           "captain": "Calvert-Lewin",
           "chipUsed": "freehit",
           "topScorer": "Calvert-Lewin",
@@ -1619,42 +1619,42 @@
           "topScorerPoints": 2
         },
         "1676621": {
-          "roundPoints": 4,
+          "roundPoints": 11,
           "captain": "Wirtz",
           "chipUsed": null,
           "topScorer": "Bogle",
           "topScorerPoints": 5
         },
         "5667657": {
-          "roundPoints": 4,
+          "roundPoints": 11,
           "captain": "De Cuyper",
           "chipUsed": null,
           "topScorer": "Bogle",
           "topScorerPoints": 5
         },
         "2039136": {
-          "roundPoints": 2,
+          "roundPoints": 18,
           "captain": "Calvert-Lewin",
           "chipUsed": null,
           "topScorer": "Calvert-Lewin",
           "topScorerPoints": 7
         },
         "302482": {
-          "roundPoints": 4,
+          "roundPoints": 20,
           "captain": "Mbeumo",
           "chipUsed": null,
           "topScorer": "Muharemović",
           "topScorerPoints": 8
         },
         "1224394": {
-          "roundPoints": 4,
+          "roundPoints": 6,
           "captain": "De Cuyper",
           "chipUsed": null,
           "topScorer": "Palmer",
           "topScorerPoints": 2
         },
         "653804": {
-          "roundPoints": 2,
+          "roundPoints": 6,
           "captain": "N.Jackson",
           "chipUsed": null,
           "topScorer": "Palmer",
