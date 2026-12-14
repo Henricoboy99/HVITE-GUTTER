@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-13T18:39:42.536376+00:00",
+  "updatedAt": "2026-12-14T08:23:05.065800+00:00",
   "classic": [
     {
       "rank": 1,
       "manager": "Marius Høyland",
       "team": "Skruf slim bror",
       "entry": 6097974,
-      "points": 991,
+      "points": 997,
       "chipsLeft": "WC 1 · FH 1 · BB 1 · TC 1"
     },
     {
       "rank": 2,
+      "manager": "Christoffer Jensen",
+      "team": "Ballon d’Orgu",
+      "entry": 893431,
+      "points": 943,
+      "chipsLeft": "WC 1 · FH 1 · BB 1 · TC 1"
+    },
+    {
+      "rank": 3,
       "manager": "Tom Erik Jåbæk",
       "team": "Tom United",
       "entry": 2817046,
       "points": 935,
       "chipsLeft": "WC 1 · FH 2 · BB 2 · TC 1"
-    },
-    {
-      "rank": 3,
-      "manager": "Christoffer Jensen",
-      "team": "Ballon d’Orgu",
-      "entry": 893431,
-      "points": 931,
-      "chipsLeft": "WC 1 · FH 1 · BB 1 · TC 1"
     },
     {
       "rank": 4,
@@ -118,7 +118,7 @@
       "manager": "Sverre Futsæter",
       "team": "SviDi Allstars",
       "entry": 302482,
-      "points": 835,
+      "points": 841,
       "chipsLeft": "WC 1 · FH 1 · BB 1 · TC 1"
     },
     {
@@ -271,8 +271,8 @@
     },
     {
       "month": "Desember",
-      "manager": "Julius Ramunddal",
-      "points": 158,
+      "manager": "Jens Christian Willas Syverstad",
+      "points": 200,
       "inProgress": true
     }
   ],
@@ -1913,112 +1913,112 @@
       "finished": false,
       "entries": {
         "6097974": {
-          "roundPoints": 12,
+          "roundPoints": 62,
           "captain": "B.Fernandes",
-          "chipUsed": null,
-          "topScorer": "N.Jackson",
-          "topScorerPoints": 20
-        },
-        "2817046": {
-          "roundPoints": 18,
-          "captain": "Haaland",
           "chipUsed": null,
           "topScorer": "N.Jackson",
           "topScorerPoints": 20
         },
         "893431": {
-          "roundPoints": 25,
+          "roundPoints": 49,
           "captain": "B.Fernandes",
           "chipUsed": null,
           "topScorer": "Groß",
           "topScorerPoints": 10
         },
+        "2817046": {
+          "roundPoints": 56,
+          "captain": "Haaland",
+          "chipUsed": null,
+          "topScorer": "N.Jackson",
+          "topScorerPoints": 20
+        },
         "2212762": {
-          "roundPoints": 16,
+          "roundPoints": 36,
           "captain": "Gibbs-White",
           "chipUsed": null,
           "topScorer": "Hill",
           "topScorerPoints": 8
         },
         "3529226": {
-          "roundPoints": 20,
+          "roundPoints": 45,
           "captain": "Haaland",
           "chipUsed": null,
           "topScorer": "Groß",
           "topScorerPoints": 10
         },
         "2039136": {
-          "roundPoints": 26,
+          "roundPoints": 82,
           "captain": "Haaland",
           "chipUsed": null,
           "topScorer": "N.Jackson",
           "topScorerPoints": 20
         },
         "5833200": {
-          "roundPoints": 27,
+          "roundPoints": 45,
           "captain": "Haaland",
           "chipUsed": null,
           "topScorer": "Groß",
           "topScorerPoints": 10
         },
         "3326579": {
-          "roundPoints": 17,
+          "roundPoints": 60,
           "captain": "Barnes",
           "chipUsed": null,
           "topScorer": "N.Jackson",
           "topScorerPoints": 20
         },
         "3513207": {
-          "roundPoints": 35,
+          "roundPoints": 83,
           "captain": "Haaland",
           "chipUsed": null,
           "topScorer": "N.Jackson",
           "topScorerPoints": 20
         },
         "1676621": {
-          "roundPoints": 28,
+          "roundPoints": 68,
           "captain": "Haaland",
           "chipUsed": null,
           "topScorer": "N.Jackson",
           "topScorerPoints": 20
         },
         "5667657": {
-          "roundPoints": 25,
+          "roundPoints": 67,
           "captain": "Haaland",
           "chipUsed": null,
           "topScorer": "N.Jackson",
           "topScorerPoints": 20
         },
         "653804": {
-          "roundPoints": 31,
+          "roundPoints": 67,
           "captain": "Haaland",
           "chipUsed": null,
           "topScorer": "N.Jackson",
           "topScorerPoints": 20
         },
         "2677347": {
-          "roundPoints": 53,
+          "roundPoints": 59,
           "captain": "Wirtz",
           "chipUsed": null,
           "topScorer": "Rogers",
           "topScorerPoints": 10
         },
         "7147920": {
-          "roundPoints": 35,
+          "roundPoints": 64,
           "captain": "Haaland",
           "chipUsed": null,
           "topScorer": "N.Jackson",
           "topScorerPoints": 20
         },
         "302482": {
-          "roundPoints": 5,
+          "roundPoints": 53,
           "captain": "B.Fernandes",
           "chipUsed": null,
           "topScorer": "N.Jackson",
           "topScorerPoints": 20
         },
         "1224394": {
-          "roundPoints": 27,
+          "roundPoints": 44,
           "captain": "Haaland",
           "chipUsed": null,
           "topScorer": "Groß",
