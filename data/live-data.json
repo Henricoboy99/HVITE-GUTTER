@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-26T19:13:02.314334+00:00",
+  "updatedAt": "2026-12-26T23:14:06.442312+00:00",
   "classic": [
     {
       "rank": 1,
       "manager": "Marius Høyland",
       "team": "Skruf slim bror",
       "entry": 6097974,
-      "points": 1130,
+      "points": 1156,
       "chipsLeft": "WC 1 · FH 1 · BB 1 · TC 1"
     },
     {
@@ -14,23 +14,23 @@
       "manager": "Tom Erik Jåbæk",
       "team": "Tom United",
       "entry": 2817046,
-      "points": 1070,
+      "points": 1098,
       "chipsLeft": "WC 1 · FH 2 · BB 1 · TC 1"
     },
     {
       "rank": 3,
-      "manager": "Christoffer Jensen",
-      "team": "Ballon d’Orgu",
-      "entry": 893431,
-      "points": 1064,
+      "manager": "Ulrik Windingstad",
+      "team": "KB club",
+      "entry": 3326579,
+      "points": 1079,
       "chipsLeft": "WC 1 · FH 1 · BB 1 · TC 1"
     },
     {
       "rank": 4,
-      "manager": "Ulrik Windingstad",
-      "team": "KB club",
-      "entry": 3326579,
-      "points": 1055,
+      "manager": "Christoffer Jensen",
+      "team": "Ballon d’Orgu",
+      "entry": 893431,
+      "points": 1076,
       "chipsLeft": "WC 1 · FH 1 · BB 1 · TC 1"
     },
     {
@@ -38,7 +38,7 @@
       "manager": "Anders Hatlo",
       "team": "Basisvarer",
       "entry": 5833200,
-      "points": 1045,
+      "points": 1073,
       "chipsLeft": "WC 1 · FH 1 · BB 1 · TC 1"
     },
     {
@@ -46,31 +46,31 @@
       "manager": "Robert Fossen",
       "team": "FuzzyBear",
       "entry": 3529226,
-      "points": 1041,
+      "points": 1055,
       "chipsLeft": "WC 1 · FH 2 · BB 1 · TC 1"
     },
     {
       "rank": 7,
-      "manager": "Oliver Obst",
-      "team": "PrøverIgjen",
-      "entry": 2212762,
-      "points": 1024,
-      "chipsLeft": "WC 1 · FH 1 · BB 1 · TC 1"
-    },
-    {
-      "rank": 8,
       "manager": "Kasper Eriksson",
       "team": "kasperse",
       "entry": 3513207,
-      "points": 1022,
+      "points": 1046,
       "chipsLeft": "WC 2 · FH 2 · BB 1 · TC 1"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "manager": "Jens Christian Willas Syverstad",
       "team": "bald fraud XI",
       "entry": 2039136,
-      "points": 1016,
+      "points": 1040,
+      "chipsLeft": "WC 1 · FH 1 · BB 1 · TC 1"
+    },
+    {
+      "rank": 9,
+      "manager": "Oliver Obst",
+      "team": "PrøverIgjen",
+      "entry": 2212762,
+      "points": 1036,
       "chipsLeft": "WC 1 · FH 1 · BB 1 · TC 1"
     },
     {
@@ -78,7 +78,7 @@
       "manager": "Andre Ubostad",
       "team": "joga",
       "entry": 1676621,
-      "points": 1001,
+      "points": 1025,
       "chipsLeft": "WC 1 · FH 2 · BB 1 · TC 1"
     },
     {
@@ -86,7 +86,7 @@
       "manager": "Henrik Nielsen",
       "team": "Drinking Goat",
       "entry": 5667657,
-      "points": 995,
+      "points": 1023,
       "chipsLeft": "WC 1 · FH 2 · BB 1 · TC 1"
     },
     {
@@ -94,7 +94,7 @@
       "manager": "Tor Olav Leksbø",
       "team": "David N’goggins",
       "entry": 653804,
-      "points": 988,
+      "points": 1014,
       "chipsLeft": "WC 1 · FH 2 · BB 1 · TC 1"
     },
     {
@@ -102,7 +102,7 @@
       "manager": "Julius Ramunddal",
       "team": "JR",
       "entry": 2677347,
-      "points": 981,
+      "points": 1012,
       "chipsLeft": "WC 1 · FH 2 · BB 1 · TC 2"
     },
     {
@@ -110,7 +110,7 @@
       "manager": "Kasper Fossen",
       "team": "BryrMegNull",
       "entry": 7147920,
-      "points": 968,
+      "points": 995,
       "chipsLeft": "WC 1 · FH 1 · BB 1 · TC 1"
     },
     {
@@ -118,7 +118,7 @@
       "manager": "Sverre Futsæter",
       "team": "SviDi Allstars",
       "entry": 302482,
-      "points": 945,
+      "points": 973,
       "chipsLeft": "WC 1 · FH 1 · BB 1 · TC 1"
     },
     {
@@ -126,7 +126,7 @@
       "manager": "Torkel Mellin-Olsen",
       "team": "The Snorkels",
       "entry": 1224394,
-      "points": 934,
+      "points": 958,
       "chipsLeft": "WC 1 · FH 2 · BB 2 · TC 1"
     }
   ],
@@ -271,8 +271,8 @@
     },
     {
       "month": "Desember",
-      "manager": "Jens Christian Willas Syverstad",
-      "points": 284,
+      "manager": "Marius Høyland",
+      "points": 338,
       "inProgress": true
     }
   ],
@@ -2147,116 +2147,116 @@
       "finished": false,
       "entries": {
         "6097974": {
-          "roundPoints": 0,
+          "roundPoints": 57,
           "captain": "Haaland",
           "chipUsed": null,
-          "topScorer": "De Cuyper",
-          "topScorerPoints": 10
+          "topScorer": "Haaland",
+          "topScorerPoints": 12
         },
         "2817046": {
-          "roundPoints": 0,
+          "roundPoints": 69,
           "captain": "Haaland",
           "chipUsed": null,
-          "topScorer": "De Cuyper",
-          "topScorerPoints": 10
-        },
-        "893431": {
-          "roundPoints": 0,
-          "captain": "B.Fernandes",
-          "chipUsed": null,
-          "topScorer": "De Cuyper",
-          "topScorerPoints": 10
+          "topScorer": "Haaland",
+          "topScorerPoints": 12
         },
         "3326579": {
-          "roundPoints": 0,
+          "roundPoints": 55,
           "captain": "Haaland",
           "chipUsed": null,
-          "topScorer": "N.Jackson",
-          "topScorerPoints": 9
+          "topScorer": "Haaland",
+          "topScorerPoints": 12
+        },
+        "893431": {
+          "roundPoints": 40,
+          "captain": "B.Fernandes",
+          "chipUsed": null,
+          "topScorer": "Haaland",
+          "topScorerPoints": 12
         },
         "5833200": {
-          "roundPoints": 0,
+          "roundPoints": 69,
           "captain": "Haaland",
           "chipUsed": null,
-          "topScorer": "De Cuyper",
-          "topScorerPoints": 10
+          "topScorer": "Haaland",
+          "topScorerPoints": 12
         },
         "3529226": {
-          "roundPoints": 0,
+          "roundPoints": 50,
           "captain": "De Cuyper",
           "chipUsed": null,
-          "topScorer": "De Cuyper",
-          "topScorerPoints": 10
-        },
-        "2212762": {
-          "roundPoints": -4,
-          "captain": "Gibbs-White",
-          "chipUsed": null,
-          "topScorer": "Vuskovic",
-          "topScorerPoints": 8
+          "topScorer": "Haaland",
+          "topScorerPoints": 12
         },
         "3513207": {
-          "roundPoints": 0,
+          "roundPoints": 58,
           "captain": "Haaland",
           "chipUsed": null,
-          "topScorer": "De Cuyper",
-          "topScorerPoints": 10
+          "topScorer": "Haaland",
+          "topScorerPoints": 12
         },
         "2039136": {
-          "roundPoints": 0,
+          "roundPoints": 42,
           "captain": "Haaland",
           "chipUsed": null,
-          "topScorer": "De Cuyper",
-          "topScorerPoints": 10
+          "topScorer": "Haaland",
+          "topScorerPoints": 12
+        },
+        "2212762": {
+          "roundPoints": 34,
+          "captain": "Gibbs-White",
+          "chipUsed": null,
+          "topScorer": "Haaland",
+          "topScorerPoints": 12
         },
         "1676621": {
-          "roundPoints": 0,
+          "roundPoints": 59,
           "captain": "Haaland",
           "chipUsed": null,
-          "topScorer": "De Cuyper",
-          "topScorerPoints": 10
+          "topScorer": "Haaland",
+          "topScorerPoints": 12
         },
         "5667657": {
-          "roundPoints": 0,
+          "roundPoints": 75,
           "captain": "Haaland",
           "chipUsed": null,
-          "topScorer": "De Cuyper",
-          "topScorerPoints": 10
+          "topScorer": "Haaland",
+          "topScorerPoints": 12
         },
         "653804": {
-          "roundPoints": 0,
+          "roundPoints": 47,
           "captain": "Haaland",
           "chipUsed": null,
-          "topScorer": "De Cuyper",
-          "topScorerPoints": 10
+          "topScorer": "Haaland",
+          "topScorerPoints": 12
         },
         "2677347": {
-          "roundPoints": -4,
+          "roundPoints": 52,
           "captain": "Haaland",
           "chipUsed": null,
-          "topScorer": "Vuskovic",
-          "topScorerPoints": 8
+          "topScorer": "Haaland",
+          "topScorerPoints": 12
         },
         "7147920": {
-          "roundPoints": 0,
+          "roundPoints": 60,
           "captain": "Haaland",
           "chipUsed": null,
-          "topScorer": "De Cuyper",
-          "topScorerPoints": 10
+          "topScorer": "Haaland",
+          "topScorerPoints": 12
         },
         "302482": {
-          "roundPoints": 0,
+          "roundPoints": 59,
           "captain": "Haaland",
           "chipUsed": null,
-          "topScorer": "De Cuyper",
-          "topScorerPoints": 10
+          "topScorer": "Haaland",
+          "topScorerPoints": 12
         },
         "1224394": {
-          "roundPoints": 0,
+          "roundPoints": 44,
           "captain": "Haaland",
           "chipUsed": null,
-          "topScorer": "De Cuyper",
-          "topScorerPoints": 10
+          "topScorer": "Haaland",
+          "topScorerPoints": 12
         }
       }
     }
