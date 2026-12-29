@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T11:50:40.180441+00:00",
+  "updatedAt": "2026-12-29T19:24:00.347154+00:00",
   "classic": [
     {
       "rank": 1,
@@ -23,7 +23,7 @@
       "team": "Tom United",
       "entry": 2817046,
       "points": 1103,
-      "chipsLeft": "WC 1 · FH 2 · BB 1 · TC 1"
+      "chipsLeft": "WC 1 · FH 1 · BB 1 · TC 1"
     },
     {
       "rank": 4,
@@ -71,7 +71,7 @@
       "team": "kasperse",
       "entry": 3513207,
       "points": 1053,
-      "chipsLeft": "WC 2 · FH 2 · BB 1 · TC 1"
+      "chipsLeft": "WC 2 · FH 1 · BB 1 · TC 1"
     },
     {
       "rank": 10,
@@ -79,7 +79,7 @@
       "team": "joga",
       "entry": 1676621,
       "points": 1051,
-      "chipsLeft": "WC 1 · FH 2 · BB 1 · TC 1"
+      "chipsLeft": "WC 1 · FH 1 · BB 1 · TC 1"
     },
     {
       "rank": 11,
@@ -87,7 +87,7 @@
       "team": "JR",
       "entry": 2677347,
       "points": 1034,
-      "chipsLeft": "WC 1 · FH 2 · BB 1 · TC 2"
+      "chipsLeft": "WC 1 · FH 1 · BB 1 · TC 2"
     },
     {
       "rank": 12,
@@ -103,7 +103,7 @@
       "team": "David N’goggins",
       "entry": 653804,
       "points": 1018,
-      "chipsLeft": "WC 1 · FH 2 · BB 1 · TC 1"
+      "chipsLeft": "WC 1 · FH 1 · BB 1 · TC 1"
     },
     {
       "rank": 14,
@@ -127,7 +127,7 @@
       "team": "The Snorkels",
       "entry": 1224394,
       "points": 972,
-      "chipsLeft": "WC 1 · FH 2 · BB 2 · TC 1"
+      "chipsLeft": "WC 1 · FH 2 · BB 1 · TC 1"
     }
   ],
   "h2h": [
@@ -273,10 +273,10 @@
       "month": "Desember",
       "manager": "Jens Christian Willas Syverstad",
       "points": 356,
-      "inProgress": false
+      "inProgress": true
     }
   ],
-  "currentEvent": 17,
+  "currentEvent": 18,
   "rounds": {
     "1": {
       "finished": true,
@@ -2257,6 +2257,123 @@
           "chipUsed": null,
           "topScorer": "Haaland",
           "topScorerPoints": 12
+        }
+      }
+    },
+    "18": {
+      "finished": false,
+      "entries": {
+        "6097974": {
+          "roundPoints": 0,
+          "captain": "Haaland",
+          "chipUsed": null,
+          "topScorer": "Trafford",
+          "topScorerPoints": 0
+        },
+        "893431": {
+          "roundPoints": 0,
+          "captain": "B.Fernandes",
+          "chipUsed": null,
+          "topScorer": "Kinsky",
+          "topScorerPoints": 0
+        },
+        "2817046": {
+          "roundPoints": 0,
+          "captain": "B.Fernandes",
+          "chipUsed": "freehit",
+          "topScorer": "Kelleher",
+          "topScorerPoints": 0
+        },
+        "5833200": {
+          "roundPoints": 0,
+          "captain": "Haaland",
+          "chipUsed": null,
+          "topScorer": "Verbruggen",
+          "topScorerPoints": 0
+        },
+        "3326579": {
+          "roundPoints": 0,
+          "captain": "Haaland",
+          "chipUsed": null,
+          "topScorer": "Raya",
+          "topScorerPoints": 0
+        },
+        "2039136": {
+          "roundPoints": 0,
+          "captain": "Haaland",
+          "chipUsed": null,
+          "topScorer": "Raya",
+          "topScorerPoints": 0
+        },
+        "2212762": {
+          "roundPoints": 0,
+          "captain": "João Pedro",
+          "chipUsed": null,
+          "topScorer": "Verbruggen",
+          "topScorerPoints": 0
+        },
+        "3529226": {
+          "roundPoints": 0,
+          "captain": "Thiago",
+          "chipUsed": null,
+          "topScorer": "Raya",
+          "topScorerPoints": 0
+        },
+        "3513207": {
+          "roundPoints": 0,
+          "captain": "B.Fernandes",
+          "chipUsed": "freehit",
+          "topScorer": "Lammens",
+          "topScorerPoints": 0
+        },
+        "1676621": {
+          "roundPoints": 0,
+          "captain": "B.Fernandes",
+          "chipUsed": "freehit",
+          "topScorer": "Tzolakis",
+          "topScorerPoints": 0
+        },
+        "2677347": {
+          "roundPoints": 0,
+          "captain": "B.Fernandes",
+          "chipUsed": "freehit",
+          "topScorer": "Lammens",
+          "topScorerPoints": 0
+        },
+        "5667657": {
+          "roundPoints": 0,
+          "captain": "Haaland",
+          "chipUsed": null,
+          "topScorer": "Raya",
+          "topScorerPoints": 0
+        },
+        "653804": {
+          "roundPoints": 0,
+          "captain": "B.Fernandes",
+          "chipUsed": "freehit",
+          "topScorer": "Petrović",
+          "topScorerPoints": 0
+        },
+        "7147920": {
+          "roundPoints": 0,
+          "captain": "Haaland",
+          "chipUsed": null,
+          "topScorer": "Donnarumma",
+          "topScorerPoints": 0
+        },
+        "302482": {
+          "roundPoints": 0,
+          "captain": "Haaland",
+          "chipUsed": null,
+          "topScorer": "Raya",
+          "topScorerPoints": 0
+        },
+        "1224394": {
+          "roundPoints": 0,
+          "captain": "Haaland",
+          "chipUsed": "bboost",
+          "topScorer": "Raya",
+          "topScorerPoints": 0
         }
       }
     }
