@@ -1,28 +1,28 @@
 {
-  "updatedAt": "2026-12-29T19:24:00.347154+00:00",
+  "updatedAt": "2026-12-30T01:00:22.231470+00:00",
   "classic": [
     {
       "rank": 1,
       "manager": "Marius Høyland",
       "team": "Skruf slim bror",
       "entry": 6097974,
-      "points": 1164,
+      "points": 1182,
       "chipsLeft": "WC 1 · FH 1 · BB 1 · TC 1"
     },
     {
       "rank": 2,
-      "manager": "Christoffer Jensen",
-      "team": "Ballon d’Orgu",
-      "entry": 893431,
-      "points": 1111,
+      "manager": "Tom Erik Jåbæk",
+      "team": "Tom United",
+      "entry": 2817046,
+      "points": 1131,
       "chipsLeft": "WC 1 · FH 1 · BB 1 · TC 1"
     },
     {
       "rank": 3,
-      "manager": "Tom Erik Jåbæk",
-      "team": "Tom United",
-      "entry": 2817046,
-      "points": 1103,
+      "manager": "Christoffer Jensen",
+      "team": "Ballon d’Orgu",
+      "entry": 893431,
+      "points": 1129,
       "chipsLeft": "WC 1 · FH 1 · BB 1 · TC 1"
     },
     {
@@ -30,7 +30,7 @@
       "manager": "Anders Hatlo",
       "team": "Basisvarer",
       "entry": 5833200,
-      "points": 1086,
+      "points": 1105,
       "chipsLeft": "WC 1 · FH 1 · BB 1 · TC 1"
     },
     {
@@ -38,7 +38,7 @@
       "manager": "Ulrik Windingstad",
       "team": "KB club",
       "entry": 3326579,
-      "points": 1081,
+      "points": 1100,
       "chipsLeft": "WC 1 · FH 1 · BB 1 · TC 1"
     },
     {
@@ -46,7 +46,7 @@
       "manager": "Jens Christian Willas Syverstad",
       "team": "bald fraud XI",
       "entry": 2039136,
-      "points": 1070,
+      "points": 1092,
       "chipsLeft": "WC 1 · FH 1 · BB 1 · TC 1"
     },
     {
@@ -54,7 +54,7 @@
       "manager": "Oliver Obst",
       "team": "PrøverIgjen",
       "entry": 2212762,
-      "points": 1062,
+      "points": 1081,
       "chipsLeft": "WC 1 · FH 1 · BB 1 · TC 1"
     },
     {
@@ -62,7 +62,7 @@
       "manager": "Robert Fossen",
       "team": "FuzzyBear",
       "entry": 3529226,
-      "points": 1059,
+      "points": 1072,
       "chipsLeft": "WC 1 · FH 2 · BB 1 · TC 1"
     },
     {
@@ -70,7 +70,7 @@
       "manager": "Kasper Eriksson",
       "team": "kasperse",
       "entry": 3513207,
-      "points": 1053,
+      "points": 1071,
       "chipsLeft": "WC 2 · FH 1 · BB 1 · TC 1"
     },
     {
@@ -78,31 +78,31 @@
       "manager": "Andre Ubostad",
       "team": "joga",
       "entry": 1676621,
-      "points": 1051,
+      "points": 1055,
       "chipsLeft": "WC 1 · FH 1 · BB 1 · TC 1"
     },
     {
       "rank": 11,
-      "manager": "Julius Ramunddal",
-      "team": "JR",
-      "entry": 2677347,
-      "points": 1034,
-      "chipsLeft": "WC 1 · FH 1 · BB 1 · TC 2"
-    },
-    {
-      "rank": 12,
       "manager": "Henrik Nielsen",
       "team": "Drinking Goat",
       "entry": 5667657,
-      "points": 1032,
+      "points": 1047,
       "chipsLeft": "WC 1 · FH 2 · BB 1 · TC 1"
+    },
+    {
+      "rank": 12,
+      "manager": "Julius Ramunddal",
+      "team": "JR",
+      "entry": 2677347,
+      "points": 1042,
+      "chipsLeft": "WC 1 · FH 1 · BB 1 · TC 2"
     },
     {
       "rank": 13,
       "manager": "Tor Olav Leksbø",
       "team": "David N’goggins",
       "entry": 653804,
-      "points": 1018,
+      "points": 1036,
       "chipsLeft": "WC 1 · FH 1 · BB 1 · TC 1"
     },
     {
@@ -110,7 +110,7 @@
       "manager": "Kasper Fossen",
       "team": "BryrMegNull",
       "entry": 7147920,
-      "points": 1017,
+      "points": 1032,
       "chipsLeft": "WC 1 · FH 1 · BB 1 · TC 1"
     },
     {
@@ -118,7 +118,7 @@
       "manager": "Sverre Futsæter",
       "team": "SviDi Allstars",
       "entry": 302482,
-      "points": 988,
+      "points": 1009,
       "chipsLeft": "WC 1 · FH 1 · BB 1 · TC 1"
     },
     {
@@ -126,7 +126,7 @@
       "manager": "Torkel Mellin-Olsen",
       "team": "The Snorkels",
       "entry": 1224394,
-      "points": 972,
+      "points": 994,
       "chipsLeft": "WC 1 · FH 2 · BB 1 · TC 1"
     }
   ],
@@ -272,7 +272,7 @@
     {
       "month": "Desember",
       "manager": "Jens Christian Willas Syverstad",
-      "points": 356,
+      "points": 378,
       "inProgress": true
     }
   ],
@@ -2264,116 +2264,116 @@
       "finished": false,
       "entries": {
         "6097974": {
-          "roundPoints": 0,
+          "roundPoints": 18,
           "captain": "Haaland",
           "chipUsed": null,
           "topScorer": "Trafford",
-          "topScorerPoints": 0
-        },
-        "893431": {
-          "roundPoints": 0,
-          "captain": "B.Fernandes",
-          "chipUsed": null,
-          "topScorer": "Kinsky",
-          "topScorerPoints": 0
+          "topScorerPoints": 6
         },
         "2817046": {
-          "roundPoints": 0,
+          "roundPoints": 28,
           "captain": "B.Fernandes",
           "chipUsed": "freehit",
-          "topScorer": "Kelleher",
-          "topScorerPoints": 0
+          "topScorer": "Elvedi",
+          "topScorerPoints": 14
+        },
+        "893431": {
+          "roundPoints": 18,
+          "captain": "B.Fernandes",
+          "chipUsed": null,
+          "topScorer": "Muharemović",
+          "topScorerPoints": 6
         },
         "5833200": {
-          "roundPoints": 0,
+          "roundPoints": 19,
           "captain": "Haaland",
           "chipUsed": null,
-          "topScorer": "Verbruggen",
-          "topScorerPoints": 0
+          "topScorer": "Muharemović",
+          "topScorerPoints": 6
         },
         "3326579": {
-          "roundPoints": 0,
+          "roundPoints": 19,
           "captain": "Haaland",
           "chipUsed": null,
-          "topScorer": "Raya",
-          "topScorerPoints": 0
+          "topScorer": "Calvert-Lewin",
+          "topScorerPoints": 6
         },
         "2039136": {
-          "roundPoints": 0,
+          "roundPoints": 22,
           "captain": "Haaland",
           "chipUsed": null,
-          "topScorer": "Raya",
-          "topScorerPoints": 0
+          "topScorer": "Muharemović",
+          "topScorerPoints": 6
         },
         "2212762": {
-          "roundPoints": 0,
+          "roundPoints": 19,
           "captain": "João Pedro",
           "chipUsed": null,
-          "topScorer": "Verbruggen",
-          "topScorerPoints": 0
+          "topScorer": "Muharemović",
+          "topScorerPoints": 6
         },
         "3529226": {
-          "roundPoints": 0,
+          "roundPoints": 13,
           "captain": "Thiago",
           "chipUsed": null,
-          "topScorer": "Raya",
-          "topScorerPoints": 0
+          "topScorer": "Groß",
+          "topScorerPoints": 5
         },
         "3513207": {
-          "roundPoints": 0,
+          "roundPoints": 18,
           "captain": "B.Fernandes",
           "chipUsed": "freehit",
-          "topScorer": "Lammens",
-          "topScorerPoints": 0
+          "topScorer": "Bogle",
+          "topScorerPoints": 6
         },
         "1676621": {
-          "roundPoints": 0,
+          "roundPoints": 4,
           "captain": "B.Fernandes",
           "chipUsed": "freehit",
-          "topScorer": "Tzolakis",
-          "topScorerPoints": 0
-        },
-        "2677347": {
-          "roundPoints": 0,
-          "captain": "B.Fernandes",
-          "chipUsed": "freehit",
-          "topScorer": "Lammens",
-          "topScorerPoints": 0
+          "topScorer": "De Cuyper",
+          "topScorerPoints": 2
         },
         "5667657": {
-          "roundPoints": 0,
+          "roundPoints": 15,
           "captain": "Haaland",
           "chipUsed": null,
-          "topScorer": "Raya",
-          "topScorerPoints": 0
+          "topScorer": "Groß",
+          "topScorerPoints": 5
         },
-        "653804": {
-          "roundPoints": 0,
+        "2677347": {
+          "roundPoints": 8,
           "captain": "B.Fernandes",
           "chipUsed": "freehit",
-          "topScorer": "Petrović",
-          "topScorerPoints": 0
+          "topScorer": "Muharemović",
+          "topScorerPoints": 6
+        },
+        "653804": {
+          "roundPoints": 18,
+          "captain": "B.Fernandes",
+          "chipUsed": "freehit",
+          "topScorer": "Elvedi",
+          "topScorerPoints": 14
         },
         "7147920": {
-          "roundPoints": 0,
+          "roundPoints": 15,
           "captain": "Haaland",
           "chipUsed": null,
-          "topScorer": "Donnarumma",
-          "topScorerPoints": 0
+          "topScorer": "Groß",
+          "topScorerPoints": 5
         },
         "302482": {
-          "roundPoints": 0,
+          "roundPoints": 21,
           "captain": "Haaland",
           "chipUsed": null,
-          "topScorer": "Raya",
-          "topScorerPoints": 0
+          "topScorer": "Muharemović",
+          "topScorerPoints": 6
         },
         "1224394": {
-          "roundPoints": 0,
+          "roundPoints": 22,
           "captain": "Haaland",
           "chipUsed": "bboost",
-          "topScorer": "Raya",
-          "topScorerPoints": 0
+          "topScorer": "Calvert-Lewin",
+          "topScorerPoints": 6
         }
       }
     }
