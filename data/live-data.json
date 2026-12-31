@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T11:44:58.217840+00:00",
+  "updatedAt": "2026-12-31T19:14:40.501391+00:00",
   "classic": [
     {
       "rank": 1,
@@ -136,31 +136,31 @@
       "manager": "Christoffer Jensen",
       "team": "Ballon d’Orgu",
       "entry": 893431,
-      "record": "12-0-5",
-      "points": 36
+      "record": "13-0-5",
+      "points": 39
     },
     {
       "rank": 2,
       "manager": "Marius Høyland",
       "team": "Skruf slim bror",
       "entry": 6097974,
-      "record": "11-0-6",
-      "points": 33
+      "record": "12-0-6",
+      "points": 36
     },
     {
       "rank": 3,
-      "manager": "Oliver Obst",
-      "team": "PrøverIgjen",
-      "entry": 2212762,
-      "record": "10-0-7",
-      "points": 30
-    },
-    {
-      "rank": 4,
       "manager": "Robert Fossen",
       "team": "FuzzyBear",
       "entry": 3529226,
-      "record": "10-0-7",
+      "record": "11-0-7",
+      "points": 33
+    },
+    {
+      "rank": 4,
+      "manager": "Oliver Obst",
+      "team": "PrøverIgjen",
+      "entry": 2212762,
+      "record": "10-0-8",
       "points": 30
     },
     {
@@ -168,47 +168,47 @@
       "manager": "Henrik Nielsen",
       "team": "Drinking Goat",
       "entry": 5667657,
-      "record": "10-0-7",
+      "record": "10-0-8",
       "points": 30
     },
     {
       "rank": 6,
-      "manager": "Kasper Fossen",
-      "team": "BryrMegNull",
-      "entry": 7147920,
-      "record": "9-0-8",
+      "manager": "Tom Erik Jåbæk",
+      "team": "Tom United",
+      "entry": 2817046,
+      "record": "9-0-9",
       "points": 27
     },
     {
       "rank": 7,
-      "manager": "Tom Erik Jåbæk",
-      "team": "Tom United",
-      "entry": 2817046,
-      "record": "8-0-9",
-      "points": 24
-    },
-    {
-      "rank": 8,
-      "manager": "Anders Hatlo",
-      "team": "Basisvarer",
-      "entry": 5833200,
-      "record": "8-0-9",
-      "points": 24
-    },
-    {
-      "rank": 9,
       "manager": "Andre Ubostad",
       "team": "joga",
       "entry": 1676621,
-      "record": "8-0-9",
-      "points": 24
+      "record": "9-0-9",
+      "points": 27
     },
     {
-      "rank": 10,
+      "rank": 8,
+      "manager": "Kasper Fossen",
+      "team": "BryrMegNull",
+      "entry": 7147920,
+      "record": "9-0-9",
+      "points": 27
+    },
+    {
+      "rank": 9,
       "manager": "Torkel Mellin-Olsen",
       "team": "The Snorkels",
       "entry": 1224394,
-      "record": "8-0-9",
+      "record": "9-0-9",
+      "points": 27
+    },
+    {
+      "rank": 10,
+      "manager": "Anders Hatlo",
+      "team": "Basisvarer",
+      "entry": 5833200,
+      "record": "8-0-10",
       "points": 24
     },
     {
@@ -216,15 +216,15 @@
       "manager": "Tor Olav Leksbø",
       "team": "David N’goggins",
       "entry": 653804,
-      "record": "7-0-10",
-      "points": 21
+      "record": "8-0-10",
+      "points": 24
     },
     {
       "rank": 12,
       "manager": "Sverre Futsæter",
       "team": "SviDi Allstars",
       "entry": 302482,
-      "record": "7-0-10",
+      "record": "7-0-11",
       "points": 21
     },
     {
@@ -232,7 +232,7 @@
       "manager": "Jens Christian Willas Syverstad",
       "team": "bald fraud XI",
       "entry": 2039136,
-      "record": "6-0-11",
+      "record": "6-0-12",
       "points": 18
     },
     {
@@ -240,7 +240,7 @@
       "manager": "Julius Ramunddal",
       "team": "JR",
       "entry": 2677347,
-      "record": "5-0-12",
+      "record": "5-0-13",
       "points": 15
     }
   ],
@@ -273,7 +273,7 @@
       "month": "Desember",
       "manager": "Jens Christian Willas Syverstad",
       "points": 432,
-      "inProgress": true
+      "inProgress": false
     }
   ],
   "currentEvent": 18,
@@ -2261,7 +2261,7 @@
       }
     },
     "18": {
-      "finished": false,
+      "finished": true,
       "entries": {
         "6097974": {
           "roundPoints": 84,
