@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:00:04.610566+00:00",
+  "updatedAt": "2027-01-02T03:11:29.096826+00:00",
   "classic": [
     {
       "rank": 1,
@@ -277,8 +277,8 @@
     },
     {
       "month": "Januar",
-      "manager": "Marius Høyland",
-      "points": 0,
+      "manager": "Ulrik Windingstad",
+      "points": 16,
       "inProgress": true
     }
   ],
@@ -2387,70 +2387,70 @@
       "finished": false,
       "entries": {
         "6097974": {
-          "roundPoints": 0,
+          "roundPoints": 14,
           "captain": "Wirtz",
           "chipUsed": null,
           "topScorer": "Calvert-Lewin",
           "topScorerPoints": 12
         },
         "2817046": {
-          "roundPoints": 0,
+          "roundPoints": 2,
           "captain": "Wirtz",
           "chipUsed": null,
           "topScorer": "Dewsbury-Hall",
           "topScorerPoints": 2
         },
         "893431": {
-          "roundPoints": 0,
+          "roundPoints": 2,
           "captain": "Isak",
           "chipUsed": null,
           "topScorer": "Muharemović",
           "topScorerPoints": 2
         },
         "3326579": {
-          "roundPoints": 0,
+          "roundPoints": 16,
           "captain": "Wirtz",
           "chipUsed": null,
           "topScorer": "Calvert-Lewin",
           "topScorerPoints": 12
         },
         "3513207": {
-          "roundPoints": 0,
+          "roundPoints": 14,
           "captain": "Haaland",
           "chipUsed": "wildcard",
           "topScorer": "Calvert-Lewin",
           "topScorerPoints": 12
         },
         "2039136": {
-          "roundPoints": 0,
+          "roundPoints": 14,
           "captain": "Haaland",
           "chipUsed": null,
           "topScorer": "Calvert-Lewin",
           "topScorerPoints": 12
         },
         "5833200": {
-          "roundPoints": 0,
+          "roundPoints": 4,
           "captain": "Haaland",
           "chipUsed": null,
           "topScorer": "Elvedi",
           "topScorerPoints": 2
         },
         "3529226": {
-          "roundPoints": 0,
+          "roundPoints": 2,
           "captain": "Wirtz",
           "chipUsed": "freehit",
           "topScorer": "Elvedi",
           "topScorerPoints": 2
         },
         "2212762": {
-          "roundPoints": 0,
+          "roundPoints": 2,
           "captain": "Wirtz",
           "chipUsed": null,
           "topScorer": "Muharemović",
           "topScorerPoints": 2
         },
         "1676621": {
-          "roundPoints": 0,
+          "roundPoints": 4,
           "captain": "Wirtz",
           "chipUsed": null,
           "topScorer": "Bogle",
@@ -2485,14 +2485,14 @@
           "topScorerPoints": 0
         },
         "1224394": {
-          "roundPoints": 0,
+          "roundPoints": 2,
           "captain": "Wirtz",
           "chipUsed": "freehit",
           "topScorer": "Trafford",
           "topScorerPoints": 2
         },
         "302482": {
-          "roundPoints": 0,
+          "roundPoints": 2,
           "captain": "Wirtz",
           "chipUsed": null,
           "topScorer": "Muharemović",
